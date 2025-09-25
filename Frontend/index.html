@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Market Research</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Deep Market Research</h1>
+            <p>AI-powered market intelligence with Perplexity API</p>
+        </header>
+
+        <div class="research-form">
+            <h2>Start New Research</h2>
+            <form id="researchForm">
+                <div class="form-group">
+                    <label for="query">Research Query:</label>
+                    <input type="text" id="query" name="query" 
+                           placeholder="e.g., electric vehicle market, SaaS competitors, healthcare technology trends" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="researchType">Research Type:</label>
+                    <select id="researchType" name="researchType">
+                        <option value="competitive_analysis">Competitive Analysis</option>
+                        <option value="market_gaps">Market Gap Identification</option>
+                        <option value="industry_trends">Industry Trends</option>
+                    </select>
+                </div>
+                
+                <button type="submit" id="researchBtn">Start Research</button>
+            </form>
+        </div>
+
+        <div id="loading" class="hidden">
+            <div class="spinner"></div>
+            <p>Conducting research... This may take a moment.</p>
+        </div>
+
+        <div id="results" class="hidden">
+            <h2>Research Results</h2>
+            <div class="result-header">
+                <span id="resultType"></span>
+                <button id="downloadPdf" class="btn-secondary">Download PDF Report</button>
+            </div>
+            <div id="resultContent" class="result-content"></div>
+        </div>
+
+        <div class="research-history">
+            <h2>Recent Research Sessions</h2>
+            <div id="historyList"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
